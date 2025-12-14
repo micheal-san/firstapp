@@ -1,0 +1,24 @@
+PODS:
+  - IQKeyboardManager (6.5.19)
+  - Masonry (1.1.0)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - IQKeyboardManager
+  - Masonry
+  - YYModel
+
+SPEC REPOS:
+  trunk:
+    - IQKeyboardManager
+    - Masonry
+    - YYModel
+
+SPEC CHECKSUMS:
+  IQKeyboardManager: c8665b3396bd0b79402b4c573eac345a31c7d485
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: ec1d23c8cec7c2d79250e0f5a6c8d1650718d5de
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>title</key>
+		<string>Basic maintenance category</string>
+		<key>icon</key>
+		<string>home_cellicon1</string>
+		<key>list</key>
+		<array>
+			<dict>
+				<key>title</key>
+				<string>Watering Can</string>
+				<key>content</key>
+				<string>Description: Used for precise watering to avoid water accumulation in plant roots or excessive moisture in leaves.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Gardening Shears</string>
+				<key>content</key>
+				<string>Description: Trimming dead leaves and shaping branches promote healthy plant growth.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Soil Mixture</string>
+				<key>content</key>
+				<string>Description: Different ingredients are mixed according to plant varieties to ensure breathability and nutrient supply.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Flower Pot/Planting Box</string>
+				<key>content</key>
+				<string>Description: Provide suitable growth space for plants, permeable and breathable, with diverse shapes.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Spray Bottle</string>
+				<key>content</key>
+				<string>Description: Provides foliar hydration for moisture loving plants and improves the humidity of the microenvironment.</string>
+			</dict>
+		</array>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Auxiliary maintenance category</string>
+		<key>icon</key>
+		<string>home_cellicon2</string>
+		<key>list</key>
+		<array>
+			<dict>
+				<key>title</key>
+				<string>Liquid Fertilizer/Granular Fertilizer</string>
+				<key>content</key>
+				<string>Description: Supplement the nutrients required by plants, promote flower bud differentiation and leaf growth.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>PH Tester</string>
+				<key>content</key>
+				<string>Description: Monitor soil acidity and alkalinity to help adjust to the appropriate range for plants.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Pest and Disease Control Agents</string>
+				<key>content</key>
+				<string>Description: Prevent or treat common pests and diseases to reduce plant damage.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Plant Support/Straps</string>
+				<key>content</key>
+				<string>Description: Fix vines or tall plants to prevent tipping or branch breakage.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Grow Light</string>
+				<key>content</key>
+				<string>Description: Supplement light energy in environments with insufficient illumination to promote photosynthesis.</string>
+			</dict>
+			<dict>
+				<key>title</key>
+				<string>Thermo-Hygrometer</string>
+				<key>content</key>
+				<string>Description: Monitor environmental conditions and adjust maintenance strategies in a timely manner.</string>
+			</dict>
+		</array>
+	</dict>
+</array>
+</plist>

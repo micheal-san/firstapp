@@ -1,0 +1,6 @@
+framework module Pods_plantcare094 {
+  umbrella header "Pods-plantcare094-umbrella.h"
+
+  export *
+  module * { export * }
+}
